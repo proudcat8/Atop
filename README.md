@@ -1,4 +1,4 @@
-# ATOP
+<h1 align="center">ATOP</h1>
 **A top built by me in pure cpp**
 
 **To use it do:**
